@@ -37,7 +37,7 @@
 <header class="kaelen-header">
   <div class="kaelen-header-inner">
     <div>
-      <p class="section-label">Level 13 Firbolg · Path of the World Tree</p>
+      <p class="section-label">Level 14 Firbolg · Barbarian (Path of the World Tree)</p>
       <h1>Kaelen Rootwalker</h1>
       <p class="kaelen-tagline">Stand tall. Reach far. Pull friends to safety and enemies into the roots.</p>
     </div>
@@ -49,9 +49,19 @@
 </header>
 
 <main class="ability-sheet">
+  <section class="callout callout-success level-up-callout" aria-label="New at Level 14">
+    <p class="callout-title">🆕 New at Level 14</p>
+    <ul>
+      <li><strong>Max HP 159</strong> (up from 148).</li>
+      <li><strong>Travel along the Tree:</strong> teleport 60 ft. when you Rage and as a Bonus Action while Raging.</li>
+      <li><strong>Once per Rage:</strong> teleport 150 ft. and bring up to six willing allies with you.</li>
+      <li><strong>Vitality of the Tree</strong> now 14 temp HP · <strong>Relentless Rage</strong> now 28 HP.</li>
+    </ul>
+  </section>
+
   <section class="stat-strip" aria-label="Kaelen's key statistics">
     <div><span>AC</span><strong>18</strong></div>
-    <div><span>HP</span><strong>148</strong></div>
+    <div><span>HP</span><strong>159</strong></div>
     <div><span>Speed</span><strong>40 ft.</strong></div>
     <div><span>Initiative</span><strong>+2</strong></div>
     <div><span>STR</span><strong>20 (+5)</strong></div>
@@ -62,11 +72,11 @@
   <section class="turn-card">
     <p class="section-label">Default combat plan</p>
     <ol class="turn-flow">
-      <li><strong>Bonus Action:</strong> Rage, then move up to 20 ft. with Instinctive Pounce.</li>
+      <li><strong>Bonus Action:</strong> Rage, then move up to 20 ft. with Instinctive Pounce <em>and</em> teleport up to 60 ft. with Travel along the Tree.</li>
       <li><strong>Action:</strong> Attack twice with Rootcleaver from up to 15 ft. away.</li>
       <li><strong>First good hit:</strong> add Heavy Weapon Master and Predatory Growth.</li>
       <li><strong>Choose control:</strong> Cleave, Push, Topple, or trade Reckless Advantage for a Brutal Strike.</li>
-      <li><strong>Start each turn:</strong> give a nearby ally temporary HP with Life-Giving Force.</li>
+      <li><strong>Later turns:</strong> Bonus Action teleport 60 ft. to the next target, and give a nearby ally Life-Giving Force temp HP.</li>
     </ol>
   </section>
 
@@ -113,7 +123,7 @@
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Other attacks</strong></div>
-        <p><strong>Thorn Whip:</strong> +7, 30 ft., 3d6 piercing and pull 10 ft. · <strong>Unarmed:</strong> +10, 9 bludgeoning while Raging; Grapple or Shove DC 18.</p>
+        <p><strong>Thorn Whip:</strong> +7, 30 ft., 3d6 piercing and pull 10 ft. · <strong>Faerie Fire</strong> (Magic Initiate, before you Rage) · <strong>Unarmed:</strong> +10, 9 bludgeoning while Raging; Grapple or Shove DC 18.</p>
       </article>
     </section>
 
@@ -124,6 +134,12 @@
       </div>
 
       <article class="ability-item ability-featured">
+        <div class="ability-name"><strong>Travel along the Tree</strong><span>New at 14 · While Raging</span></div>
+        <p>When you activate Rage and as a <strong>Bonus Action</strong> while Raging, teleport up to <strong>60 ft.</strong> to an unoccupied space you can see.</p>
+        <p class="ability-note"><strong>Once per Rage:</strong> extend it to <strong>150 ft.</strong> and bring up to <strong>six willing creatures</strong> within 10 ft. of you — a full-party escape or flank.</p>
+      </article>
+
+      <article class="ability-item">
         <div class="ability-name"><strong>Rage</strong><span>Bonus Action · 5 / Long Rest</span></div>
         <p>Resistance to <strong>bludgeoning, piercing, and slashing</strong>; Advantage on STR checks and STR saves; +3 damage with STR-based attacks.</p>
         <p class="ability-note">Regain one use on a Short Rest. Extend it with a Bonus Action when needed; maximum duration 10 minutes.</p>
@@ -131,7 +147,7 @@
 
       <article class="ability-item">
         <div class="ability-name"><strong>Relentless Rage</strong><span>When dropped to 0 HP</span></div>
-        <p>While Raging, make a <strong>DC 10 CON save</strong>. On success, stay up at <strong>26 HP</strong>. DC rises by 5 after each success and resets on a Short or Long Rest.</p>
+        <p>While Raging, make a <strong>DC 10 CON save</strong>. On success, stay up at <strong>28 HP</strong>. DC rises by 5 after each success and resets on a Short or Long Rest.</p>
       </article>
 
       <article class="ability-item">
@@ -141,7 +157,7 @@
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Gear defenses</strong></div>
-        <p><strong>Ring + Cloak of Protection:</strong> their AC and saving throw bonuses are already included. <strong>Adamantine chain shirt:</strong> critical hits against you become normal hits.</p>
+        <p><strong>Ring + Cloak of Protection:</strong> their AC and saving throw bonuses are already included (STR save +12, CON +11). <strong>Adamantine chain shirt:</strong> critical hits against you become normal hits.</p>
       </article>
     </section>
 
@@ -153,7 +169,7 @@
 
       <article class="ability-item ability-featured">
         <div class="ability-name"><strong>Vitality of the Tree</strong><span>When Rage begins</span></div>
-        <p>Gain <strong>13 temporary HP</strong>. Temporary HP does not stack; keep whichever amount is higher.</p>
+        <p>Gain <strong>14 temporary HP</strong>. Temporary HP does not stack; keep whichever amount is higher.</p>
       </article>
 
       <article class="ability-item">
@@ -195,11 +211,12 @@
     <div><strong>Reckless Attack</strong><span>Advantage for you, then attacks against you have Advantage until your next turn.</span></div>
     <div><strong>Hew</strong><span>After a melee critical hit or dropping a creature to 0 HP, attack again with that weapon as a Bonus Action.</span></div>
     <div><strong>Primal Knowledge</strong><span>While Raging, use STR for Acrobatics, Intimidation, Perception, Stealth, or Survival.</span></div>
+    <div><strong>Teleport budget</strong><span>60 ft. every Bonus Action while Raging; the 150-ft. group teleport is once per Rage — save it for a rescue or escape.</span></div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <p>The Storm's Debt · Kaelen's Level 13 quick reference · <a href="party.html">← Back to the Party</a></p>
+  <p>The Storm's Debt · Kaelen's Level 14 quick reference · <a href="party.html">← Back to the Party</a></p>
 </footer>
 
 </body>
