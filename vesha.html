@@ -37,7 +37,7 @@
 <header class="kaelen-header">
   <div class="kaelen-header-inner">
     <div>
-      <p class="section-label">Level 13 Loxodon · Bard 4 / Cleric 9 (Twilight Domain)</p>
+      <p class="section-label">Level 14 Loxodon · Bard 5 (College of Eloquence) / Cleric 9 (Twilight Domain)</p>
       <h1>Vesha</h1>
       <p class="kaelen-tagline">Share the dark, mend the wounded, and let no one lose heart while you're standing.</p>
     </div>
@@ -49,13 +49,23 @@
 </header>
 
 <main class="ability-sheet">
+  <section class="callout callout-success level-up-callout" aria-label="New at Level 14">
+    <p class="callout-title">🆕 New at Level 14 (Bard 5)</p>
+    <ul>
+      <li><strong>Font of Inspiration:</strong> Bardic Inspiration (now <strong>d8</strong>) refreshes on a Short Rest, and you can spend a spell slot to regain a use.</li>
+      <li><strong>3rd-level Bard spells</strong> and <strong>7th-level slots</strong> on the multiclass table.</li>
+      <li><strong>College of Eloquence</strong> covered: Unsettling Words and Silver Tongue.</li>
+      <li><strong>Updated numbers:</strong> AC 20 · HP 87 · Cleric DC 17.</li>
+    </ul>
+  </section>
+
   <section class="stat-strip" aria-label="Vesha's key statistics">
-    <div><span>AC</span><strong>21</strong></div>
-    <div><span>HP</span><strong>94</strong></div>
+    <div><span>AC</span><strong>20</strong></div>
+    <div><span>HP</span><strong>87</strong></div>
     <div><span>Speed</span><strong>30 ft.</strong></div>
-    <div><span>Initiative</span><strong>+1</strong></div>
-    <div><span>WIS</span><strong>20 (+5)</strong></div>
-    <div><span>Save DC</span><strong>18</strong></div>
+    <div><span>Initiative</span><strong>+0</strong></div>
+    <div><span>WIS</span><strong>18 (+4)</strong></div>
+    <div><span>Save DC (Clr / Bard)</span><strong>17 / 14</strong></div>
     <div><span>Channel Divinity</span><strong>3 / Long Rest</strong></div>
   </section>
 
@@ -63,10 +73,10 @@
     <p class="section-label">Default combat plan</p>
     <ol class="turn-flow">
       <li><strong>Before initiative:</strong> Vigilant Blessing to give one ally Advantage on their initiative roll.</li>
-      <li><strong>Turn 1:</strong> Cast Bless on up to three allies, or open with Twilight Sanctuary if the fight starts rough.</li>
-      <li><strong>Action:</strong> Channel Divinity — Divine Spark to heal an ally or blast an enemy at 30 ft.</li>
-      <li><strong>Melee moment:</strong> Moon Sickle for a quick hit while keeping Concentration.</li>
-      <li><strong>End of turn:</strong> Refresh Twilight Sanctuary's temp HP/charmed-frightened cleanse if allies are near.</li>
+      <li><strong>Turn 1:</strong> Twilight Sanctuary (Action) — then use the Bless bead as a Bonus Action.</li>
+      <li><strong>Action:</strong> Divine Spark to heal or blast at 30 ft., or a big spell like Aura of Life or Circle of Power.</li>
+      <li><strong>Bonus Action:</strong> Healing Word, Unsettling Words on a boss before a party save-spell, or Finger Guns.</li>
+      <li><strong>Every turn:</strong> creatures ending their turn in the Sanctuary get 1d6 + 9 temp HP or shake off charm/fear.</li>
     </ol>
   </section>
 
@@ -79,7 +89,12 @@
 
       <article class="ability-item ability-featured">
         <div class="ability-name"><strong>Channel Divinity — Divine Spark</strong><span>Action · 30 ft.</span></div>
-        <p>Choose a creature within 30 ft.: restore <strong>2d8 + 5 HP</strong>, or force a <strong>DC 18 CON save</strong> — on a failure it takes <strong>2d8 + 5 necrotic or radiant</strong> damage (half on a success).</p>
+        <p>Choose a creature within 30 ft.: restore <strong>2d8 + 4 HP</strong>, or force a <strong>DC 17 CON save</strong> — on a failure it takes <strong>2d8 + 4 necrotic or radiant</strong> damage (half on a success).</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Finger Guns</strong><span>Cantrip · Bonus Action to ready · 1 minute</span></div>
+        <p><strong>+6 to hit</strong> · range 120/480 ft. · <strong>2d6 force</strong> · Slow mastery.</p>
       </article>
 
       <article class="ability-item">
@@ -88,13 +103,13 @@
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Sear Undead</strong><span>Channel Divinity · vs. undead</span></div>
-        <p>Deal 1d8 radiant damage to an undead creature within range as part of your Channel Divinity uses.</p>
+        <div class="ability-name"><strong>Turn Undead + Sear Undead</strong><span>Channel Divinity · DC 17 WIS</span></div>
+        <p>Undead within 30 ft. that fail are Frightened and Incapacitated for 1 minute, and take <strong>4d8 radiant</strong> from Sear Undead.</p>
       </article>
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Other options</strong></div>
-        <p><strong>Unarmed Strike:</strong> +7, 3 bludgeoning · <strong>Finger Guns:</strong> cantrip, +9/+10 to hit, 2d6 force at range.</p>
+        <p><strong>Shining Smite</strong> (bead) · <strong>Moonbeam</strong> · <strong>Thunderwave</strong> · <strong>Unarmed Strike:</strong> +7, 3 bludgeoning.</p>
       </article>
     </section>
 
@@ -105,18 +120,23 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Twilight Sanctuary</strong><span>Channel Divinity · 30-ft. sphere</span></div>
-        <p>Create a 30-ft. dim-light sphere for 1 minute. On your turn, choose creatures inside to gain <strong>1d6 + 9 temporary HP</strong>, or end one Charmed or Frightened condition on them.</p>
+        <div class="ability-name"><strong>Twilight Sanctuary</strong><span>Channel Divinity · 30-ft. sphere · 1 minute</span></div>
+        <p>A 30-ft. dim-light sphere moves with you. Whenever a creature (including you) ends its turn inside, grant it <strong>1d6 + 9 temporary HP</strong> or end one Charmed or Frightened effect on it.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Steps of Night</strong><span>Bonus Action · 5 / Long Rest</span></div>
+        <p>In dim light or darkness — including your own Sanctuary — gain a flying speed of 30 ft. for 1 minute.</p>
       </article>
 
       <article class="ability-item">
         <div class="ability-name"><strong>Loxodon Serenity</strong><span>Passive</span></div>
-        <p>Advantage on saving throws against being Charmed or Frightened, plus a bonus on saving throws in general — Vesha resists mental control unusually well.</p>
+        <p>Advantage on saving throws against being Charmed or Frightened — Vesha resists mental control unusually well.</p>
       </article>
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Numbers that matter</strong></div>
-        <p>AC 21 · WIS and CHA saves proficient · Darkvision 300 ft. from Eyes of Night · high passive Perception/Insight.</p>
+        <p>AC 20 · DEX save +6, CHA +7, WIS +5 (+1 on all saves included) · Darkvision 300 ft. · Passive Perception 19, Insight 16.</p>
       </article>
     </section>
 
@@ -127,21 +147,26 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Divine Spark (heal side)</strong><span>Action · 30 ft.</span></div>
-        <p>Restore <strong>2d8 + 5 HP</strong> to a creature within range — Vesha's fastest single-target heal, usable at range without Concentration.</p>
+        <div class="ability-name"><strong>Big heals</strong><span>Cleric prepared</span></div>
+        <p><strong>Aura of Vitality</strong> (2d6 Bonus Action heal each turn) · <strong>Aura of Life</strong> (necrotic resistance, allies at 0 HP pop up to 1) · <strong>Circle of Power</strong> (Advantage on saves vs. magic).</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Twilight Sanctuary (temp HP)</strong><span>Once per turn while active</span></div>
-        <p>Grant <strong>1d6 + 9 temporary HP</strong> to a creature in the sphere each of your turns — stack this before an alpha strike lands on the party.</p>
+        <div class="ability-name"><strong>Quick heals</strong><span>Bard spells</span></div>
+        <p><strong>Healing Word</strong> (Bonus Action) · <strong>Cure Wounds</strong> · <strong>Verdant Heal</strong> (2d8 + spell level, Reaction on the sheet) · <strong>Divine Spark</strong> heal side.</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Eyes of Night</strong><span>1 / Long Rest</span></div>
-        <p>Share 300-ft. Darkvision with up to five allies for 1 hour — invaluable before a dungeon crawl or a night ambush.</p>
+        <div class="ability-name"><strong>Necklace of Prayer Beads</strong><span>Bonus Action · each bead 1 / dawn</span></div>
+        <p><strong>Bless</strong> · <strong>Cure Wounds</strong> (2nd) · <strong>Shining Smite</strong> · <strong>Guardian of Faith</strong> · <strong>Greater Restoration</strong> · <strong>Wind Walk</strong>.</p>
       </article>
 
-      <p class="panel-reminder"><strong>Remember:</strong> as a Bard/Cleric, Vesha also has the full spell list to prepare from — check daily prepared spells for additional healing (Cure Wounds, Mass Healing Word, etc.) beyond Channel Divinity.</p>
+      <article class="ability-item">
+        <div class="ability-name"><strong>Eyes of Night</strong><span>Action · 1 / Long Rest (or spend a slot)</span></div>
+        <p>Share 300-ft. Darkvision with up to <strong>four</strong> willing creatures within 10 ft. for 1 hour.</p>
+      </article>
+
+      <p class="panel-reminder"><strong>Remember:</strong> Your Bardic Inspiration use (d8) now comes back on a Short Rest — spend it freely, and burn a spare slot to get one back mid-fight.</p>
     </section>
 
     <section class="ability-panel ability-reactions">
@@ -151,22 +176,32 @@
       </div>
 
       <article class="ability-item ability-featured">
+        <div class="ability-name"><strong>Verdant Heal</strong><span>1st-level · Reaction</span></div>
+        <p>Heal a creature you can see for <strong>2d8 + spell level</strong> — catch an ally the moment they drop.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Feather Fall</strong><span>1st-level · Reaction</span></div>
+        <p>Save up to five falling creatures — keep it in mind around storms, cliffs, and flying foes.</p>
+      </article>
+
+      <article class="ability-item">
         <div class="ability-name"><strong>Opportunity Attack</strong><span>Reaction</span></div>
         <p>Make one attack with the Moon Sickle when a creature leaves your reach without Disengaging.</p>
       </article>
 
-      <p class="panel-reminder"><strong>Reaction check:</strong> Keep at least one leveled spell slot open for a reaction-triggered spell (like Shield-type effects) if your build includes one.</p>
+      <p class="panel-reminder"><strong>Reaction check:</strong> Hold your reaction for Verdant Heal when an ally is close to 0 HP.</p>
     </section>
 
     <section class="ability-panel ability-spells">
       <div class="ability-heading">
         <span class="ability-icon" aria-hidden="true">✨</span>
-        <div><p class="section-label">Bard + Cleric casting · +10 to hit, DC 18</p><h2>Spells</h2></div>
+        <div><p class="section-label">Cleric (WIS) +9 / DC 17 · Bard (CHA) +6 / DC 14</p><h2>Spells</h2></div>
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Bless</strong><span>1st-level · Concentration</span></div>
-        <p>Up to three creatures add 1d4 to attack rolls and saving throws — open most fights with this before swinging.</p>
+        <div class="ability-name"><strong>Unsettling Words</strong><span>Bonus Action · Bardic Inspiration</span></div>
+        <p>A creature within 60 ft. subtracts your Bardic Inspiration die (<strong>1d8</strong>) from its next saving throw — use it right before your Moonbeam or an ally's Hold Monster or Polymorph.</p>
       </article>
 
       <article class="ability-item">
@@ -174,9 +209,14 @@
         <p>Finger Guns · Guidance · Light · Mending · Message · Prestidigitation.</p>
       </article>
 
+      <article class="ability-item">
+        <div class="ability-name"><strong>Cleric spells</strong><span>Slots up to 7th level</span></div>
+        <p>Faerie Fire · Sleep · Moonbeam · See Invisibility · Aura of Vitality · Leomund's Tiny Hut · Aura of Life · Greater Invisibility · Circle of Power · Mislead.</p>
+      </article>
+
       <article class="ability-item compact">
-        <div class="ability-name"><strong>Full spell list</strong></div>
-        <p>As Bard 4/Cleric 9, Vesha prepares from both class lists daily — bring Guidance and Bless as reliable staples, and swap higher-level slots to match the day's needs.</p>
+        <div class="ability-name"><strong>Bard spells</strong></div>
+        <p>Healing Word · Cure Wounds · Verdant Heal · Thunderwave · Feather Fall · Comprehend Languages · Memorize · Charm Person (Magic Initiate).</p>
       </article>
     </section>
 
@@ -192,26 +232,26 @@
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Loxodon Serenity</strong><span>Passive</span></div>
-        <p>Advantage on saves vs. Charmed and Frightened makes Vesha herself hard to control, letting her keep casting when others panic.</p>
+        <div class="ability-name"><strong>Faerie Fire / Moonbeam</strong><span>DC 17</span></div>
+        <p>Faerie Fire gives the party Advantage and reveals invisible foes; Moonbeam zones off an area every turn.</p>
       </article>
 
       <article class="ability-item compact">
-        <div class="ability-name"><strong>Divine Spark (damage side)</strong></div>
-        <p>A failed CON save doesn't just deal damage — it's a reliable way to threaten enemies relying on Concentration spells from range.</p>
+        <div class="ability-name"><strong>Silver Tongue</strong></div>
+        <p>Out of combat, treat any d20 roll of 9 or lower on Persuasion or Deception as a 10.</p>
       </article>
     </section>
   </div>
 
   <section class="quick-reminders">
-    <div><strong>Sphere upkeep</strong><span>Twilight Sanctuary lasts 1 minute — recast it before it expires if the fight is dragging.</span></div>
-    <div><strong>Spark vs. Sickle</strong><span>Use Divine Spark for burst healing or damage at range; save the Sickle for when you're already in melee.</span></div>
-    <div><strong>Prepared spells</strong><span>Re-check your daily prepared list — Bless and Guidance are staples, but swap the rest to the day's needs.</span></div>
+    <div><strong>Sanctuary upkeep</strong><span>Twilight Sanctuary lasts 1 minute — you get 3 Channel Divinity uses per Long Rest and regain one on a Short Rest.</span></div>
+    <div><strong>Beads are Bonus Actions</strong><span>Prayer beads let you Bless or heal without spending your Action or a slot.</span></div>
+    <div><strong>Two spell DCs</strong><span>Cleric spells use WIS (DC 17); Bard spells use CHA (DC 14) — lean on Cleric spells for saves.</span></div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <p>The Storm's Debt · Vesha's Level 13 quick reference · <a href="party.html">← Back to the Party</a></p>
+  <p>The Storm's Debt · Vesha's Level 14 quick reference · <a href="party.html">← Back to the Party</a></p>
 </footer>
 
 </body>

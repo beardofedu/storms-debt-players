@@ -719,6 +719,26 @@ blockquote {
   padding: .85rem 1rem;
 }
 
+.level-up-callout {
+  margin: 0 0 1rem;
+}
+
+.level-up-callout ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: .35rem 1.25rem;
+  margin: .25rem 0 0;
+  padding-left: 1.1rem;
+}
+
+.level-up-callout li {
+  color: var(--text-muted);
+  font-size: .8rem;
+  line-height: 1.45;
+}
+
+.level-up-callout li strong { color: var(--text); }
+
 .turn-flow {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -927,6 +947,11 @@ blockquote {
   .stat-strip strong { color: #111; font-size: 8px; }
   .turn-card { background: none; border-color: #777; margin-bottom: .045in; padding: .035in; }
   .turn-flow { gap: .035in; }
+  .level-up-callout { background: none; border-color: #777; margin: 0 0 .045in; padding: .03in .05in; }
+  .level-up-callout .callout-title { color: #111; font-size: 7px; margin-bottom: .01in; }
+  .level-up-callout ul { gap: .01in .08in; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .level-up-callout li { color: #222; font-size: 5.8px; line-height: 1.18; }
+  .level-up-callout li strong { color: #111; }
   .turn-flow li { color: #222; font-size: 6.2px; line-height: 1.2; }
   .ability-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .045in; }
   .ability-panel { background: none; border-color: #777; padding: .045in; }

@@ -37,7 +37,7 @@
 <header class="kaelen-header">
   <div class="kaelen-header-inner">
     <div>
-      <p class="section-label">Level 13 Harengon · Rogue 3 / Warlock 10</p>
+      <p class="section-label">Level 14 Harengon · Rogue 3 (Swashbuckler) / Warlock 11 (Hexblade)</p>
       <h1>"Flopsy" Jack</h1>
       <p class="kaelen-tagline">Get the advantage, land the sneaky hit, and be somewhere else before it matters.</p>
     </div>
@@ -49,24 +49,34 @@
 </header>
 
 <main class="ability-sheet">
+  <section class="callout callout-success level-up-callout" aria-label="New at Level 14">
+    <p class="callout-title">🆕 New at Level 14 (Warlock 11)</p>
+    <ul>
+      <li><strong>Max HP 115</strong> (up from 107) · <strong>AC 20</strong>.</li>
+      <li><strong>3 Pact Magic slots</strong> (5th level) per Short Rest.</li>
+      <li><strong>Mystic Arcanum (6th):</strong> Weave Numen, 1 / Long Rest.</li>
+      <li><strong>Guide refresh:</strong> now covers Hexblade's Curse, Eldritch Smite, Lifedrinker, and the current spell list.</li>
+    </ul>
+  </section>
+
   <section class="stat-strip" aria-label="Jack's key statistics">
-    <div><span>AC</span><strong>19</strong></div>
-    <div><span>HP</span><strong>107</strong></div>
-    <div><span>Speed</span><strong>40 ft.</strong></div>
+    <div><span>AC</span><strong>20</strong></div>
+    <div><span>HP</span><strong>115</strong></div>
+    <div><span>Speed</span><strong>30 ft.</strong></div>
     <div><span>Initiative</span><strong>+14</strong></div>
     <div><span>DEX</span><strong>20 (+5)</strong></div>
     <div><span>Save DC</span><strong>17</strong></div>
-    <div><span>Pact Slots</span><strong>2 (5th) / Short Rest</strong></div>
+    <div><span>Pact Slots</span><strong>3 (5th) / Short Rest</strong></div>
   </section>
 
   <section class="turn-card">
     <p class="section-label">Default combat plan</p>
     <ol class="turn-flow">
-      <li><strong>Bonus Action:</strong> Cunning Action to Hide or reposition for Advantage before you swing.</li>
-      <li><strong>Action:</strong> Attack twice with Gambler's Blade (Pact of the Blade + Thirsting Blade).</li>
-      <li><strong>First hit with Advantage:</strong> add Sneak Attack (2d6).</li>
-      <li><strong>Need range or an opener?</strong> Eldritch Blast for 3 beams instead of melee.</li>
-      <li><strong>Need control?</strong> Whip (10-ft. reach, Slow) or Booming Blade to punish a runner.</li>
+      <li><strong>Bonus Action (turn 1):</strong> Hexblade's Curse the biggest threat — +5 damage, crits on 19–20.</li>
+      <li><strong>Action:</strong> Attack twice with Gambler's Blade (Thirsting Blade); Vex sets up Advantage for the second swing.</li>
+      <li><strong>On a hit:</strong> add Sneak Attack (2d6), Lifedrinker (1d6), and Eldritch Smite (6d8 + Prone) when it matters.</li>
+      <li><strong>Need range?</strong> Eldritch Blast (3 beams) or Hold Monster on a big target.</li>
+      <li><strong>Later turns:</strong> Cunning Action, Rabbit Hop, or Shadow Step to reposition for Advantage.</li>
     </ol>
   </section>
 
@@ -86,22 +96,33 @@
       <article class="ability-item">
         <div class="ability-name"><strong>Sneak Attack</strong><span>Once per turn · 2d6</span></div>
         <p>Add 2d6 damage to one hit each turn when you have Advantage on the attack, or when another enemy of the target is within 5 ft. of it and you don't have Disadvantage.</p>
+        <p class="ability-note"><strong>Cloak of Shadows and Pact:</strong> once per Short Rest, add another <strong>2d6 necrotic</strong> to a Sneak Attack.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Pact blade riders</strong><span>Once per turn each</span></div>
+        <p><strong>Eldritch Smite:</strong> spend a Pact slot for <strong>+6d8 force</strong> and knock a Huge-or-smaller target Prone.</p>
+        <p><strong>Lifedrinker:</strong> +1d6 necrotic, psychic, or radiant; you may spend a Hit Die to heal.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Hexblade's Curse</strong><span>Bonus Action · 1 / Short Rest · 30 ft.</span></div>
+        <p>For 1 minute: <strong>+5 damage</strong> against the target, crit on <strong>19–20</strong>, and regain <strong>15 HP</strong> when it dies.</p>
       </article>
 
       <article class="ability-item">
         <div class="ability-name"><strong>Eldritch Blast</strong><span>Cantrip · 120 ft.</span></div>
-        <p><strong>+9 to hit</strong>, three beams of <strong>1d10 + 4 force</strong> each (Agonizing Blast), can target the same or different creatures.</p>
+        <p><strong>+9 to hit</strong>, three beams of <strong>1d10 force</strong> each, can target the same or different creatures.</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Smart-weapon cantrips</strong><span>Replaces one weapon attack</span></div>
-        <p><strong>Booming Blade:</strong> melee hit, then +2d8 thunder if the target willingly moves before your next turn.</p>
-        <p><strong>Green-Flame Blade:</strong> melee hit, then 2d8 fire to another creature within 5 ft. of the target.</p>
+        <div class="ability-name"><strong>Blade cantrips</strong><span>Replaces one weapon attack</span></div>
+        <p><strong>Booming Blade:</strong> +2d8 thunder on hit, +3d8 more if the target willingly moves · <strong>Green-Flame Blade:</strong> +2d8 fire, 2d8 + 4 to a second creature within 5 ft. · <strong>Frigid Blade:</strong> +2d6 cold · <strong>Vengeful Blade:</strong> 3d8.</p>
       </article>
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Other weapons</strong></div>
-        <p><strong>Whip:</strong> +10, 10-ft. reach, 1d4 + 7, Slow mastery · <strong>Shortbow:</strong> +10, 1d6 + 5, Vex · <strong>Crossbow, Heavy:</strong> +10, 1d10 + 5.</p>
+        <p><strong>Whip:</strong> +10, 10-ft. reach, 1d4 + 7, Slow · <strong>Shortbow:</strong> +10, 1d6 + 5, Vex · <strong>Heavy Crossbow:</strong> +10, 1d10 + 5, Push · <strong>Dagger:</strong> +10, 1d4 + 7 · <strong>Sorcerous Burst:</strong> +9, 3d8.</p>
       </article>
     </section>
 
@@ -112,18 +133,23 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Cunning Action</strong><span>Bonus Action</span></div>
-        <p>Dash, Disengage, or Hide for free every turn. Use it to break line of sight, escape a grapple threat, or set up Advantage before your Action.</p>
+        <div class="ability-name"><strong>Mobility kit</strong><span>Bonus Actions</span></div>
+        <p><strong>Cunning Action:</strong> Dash, Disengage, or Hide · <strong>Rabbit Hop:</strong> jump 25 ft. without provoking (5 / Long Rest) · <strong>Shadow Step:</strong> teleport 30 ft., then Advantage on your next attack (1 / Short Rest) · <strong>Misty Step</strong>.</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Accursed Specter</strong><span>Hexblade patron feature</span></div>
-        <p>When you or an ally reduces a humanoid to 0 HP, you can bind its spirit as a temporary Accursed Specter that fights alongside you and can soak attacks meant for the party.</p>
+        <div class="ability-name"><strong>Armor of Agathys</strong><span>Bonus Action · Pact slot</span></div>
+        <p>At 5th level: <strong>25 temp HP</strong>, and anything that hits you in melee takes 25 cold damage while the temp HP lasts.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Accursed Specter</strong><span>1 / Long Rest</span></div>
+        <p>When you slay a humanoid, raise its spirit as a specter with temp HP that fights for you until your next Long Rest.</p>
       </article>
 
       <article class="ability-item compact">
         <div class="ability-name"><strong>Numbers that matter</strong></div>
-        <p>AC 19 · strong DEX/CON/CHA saves · Darkvision 120 ft. · high passive Stealth from DEX 20 and rogue training.</p>
+        <p>AC 20 · DEX save +11, CON +9, INT +8 · War Caster: Advantage on Concentration saves · Devil's Sight · Netherese Ring: +1 AC and saves.</p>
       </article>
     </section>
 
@@ -134,11 +160,19 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Party utility</strong><span>Skills &amp; face</span></div>
-        <p>Jack's job is information and options, not restoring HP: leverage Expertise skills and high CHA to talk, scout, and disarm problems before they become damage.</p>
+        <div class="ability-name"><strong>Self-sustain</strong><span>No healing spells</span></div>
+        <p>Lifedrinker lets you spend Hit Dice mid-fight, Hexblade's Curse refunds <strong>15 HP</strong> on a kill, and Armor of Agathys absorbs the first hits.</p>
       </article>
 
-      <p class="panel-reminder"><strong>Remember:</strong> Jack has no direct healing spell on the sheet. Keep him alive with distance, Cunning Action, and Advantage-fishing instead of standing in the open.</p>
+      <article class="ability-item">
+        <div class="ability-name"><strong>Party utility</strong><span>Skills &amp; face</span></div>
+        <p>Expertise in Stealth and Persuasion, plus Find Familiar, Unseen Servant, Detect Magic, Remove Curse, Dispel Magic, and Teleportation Circle.</p>
+      </article>
+
+      <article class="ability-item compact">
+        <div class="ability-name"><strong>Potions in the pack</strong></div>
+        <p>A resistance potion for every damage type (acid through thunder) plus a Potion of Heroism — drink the right one before a known threat.</p>
+      </article>
     </section>
 
     <section class="ability-panel ability-reactions">
@@ -148,32 +182,52 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Opportunity Attack</strong><span>Reaction</span></div>
-        <p>Make one melee attack when a creature you can see leaves your reach without Disengaging. With the Whip out, this threatens 10 ft.</p>
+        <div class="ability-name"><strong>Shield / Counterspell</strong><span>Reaction · Pact slot</span></div>
+        <p>+5 AC until your next turn, or stop an enemy spell outright.</p>
       </article>
 
-      <p class="panel-reminder"><strong>Reaction check:</strong> Before a creature leaves your reach, decide whether the Opportunity Attack or holding the reaction for a better opening serves you more.</p>
+      <article class="ability-item">
+        <div class="ability-name"><strong>Armor of Hexes</strong><span>vs. your cursed target</span></div>
+        <p>When the target of Hexblade's Curse hits you, roll a d6 — on a <strong>4+</strong> the attack misses.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Lucky Footwork / Shadowskin</strong><span>Defensive reactions</span></div>
+        <p>Add 1d4 to a failed DEX save · in dim light or darkness, reduce incoming damage by <strong>1d10 + 4</strong> (1 / Long Rest).</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Reactive Spell / Opportunity Attack</strong><span>War Caster</span></div>
+        <p>When a creature provokes, cast a single-target 1-action spell at it instead of attacking. With the Whip out, you threaten 10 ft.</p>
+      </article>
+
+      <p class="panel-reminder"><strong>Reaction check:</strong> Shield, Counterspell, and Weave Numen threads all compete for one reaction — decide which threat matters most this round.</p>
     </section>
 
     <section class="ability-panel ability-spells">
       <div class="ability-heading">
         <span class="ability-icon" aria-hidden="true">✨</span>
-        <div><p class="section-label">Warlock casting · +9 to hit, DC 17</p><h2>Spells</h2></div>
+        <div><p class="section-label">Warlock casting · +9 to hit, DC 17 · all slots cast at 5th level</p><h2>Spells</h2></div>
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Storm Stallion</strong><span>4th-level · Action</span></div>
-        <p><strong>+9 to hit</strong>, a 60-ft. line hits for <strong>7d8 damage</strong>. Save this for a nova turn against grouped enemies.</p>
+        <div class="ability-name"><strong>Weave Numen</strong><span>Mystic Arcanum (6th) · 1 / Long Rest</span></div>
+        <p>Sense magic within 120 ft. and gain <strong>13 threads</strong>. Spend 1 to upcast a spell by one level (and gain temp HP), or as a Reaction to interrupt a spell cast within 120 ft. — 3rd level or lower simply fails.</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Cantrips known</strong></div>
-        <p>Eldritch Blast · Booming Blade · Green-Flame Blade · Jolt (+9, 3d8) · Sorcerous Burst · Vengeful Blade · Accursed Specter Life Drain (touch, 3d6) · Mending.</p>
+        <div class="ability-name"><strong>Hold Monster</strong><span>5th-level · WIS save · Concentration</span></div>
+        <p>Paralyze one creature — any hit from within 5 ft. is a crit (not Whip hits from 10 ft.). Pair it with Eldritch Smite for a massive turn.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Spells known</strong></div>
+        <p>Armor of Agathys · Shield · Misty Step · Darkbolt · Counterspell · Dispel Magic · Remove Curse · Polybrachia · Shadow of Moil · Hold Monster · Teleportation Circle · Contact Other Plane.</p>
       </article>
 
       <article class="ability-item compact">
-        <div class="ability-name"><strong>Utility</strong></div>
-        <p><strong>Unseen Servant</strong> (Eldritch Invocation) — a free invisible helper for fetching, opening, and simple chores between fights.</p>
+        <div class="ability-name"><strong>Invocations</strong></div>
+        <p>Pact of the Blade · Thirsting Blade · Eldritch Smite · Lifedrinker · Devil's Sight · Pact of the Chain (familiar can attack in place of one of yours) · Pact of the Tome.</p>
       </article>
     </section>
 
@@ -184,31 +238,36 @@
       </div>
 
       <article class="ability-item ability-featured">
-        <div class="ability-name"><strong>Whip — Slow mastery</strong><span>On a hit</span></div>
-        <p>Reduce the target's speed by 10 ft. until the start of your next turn. Great for keeping a caster or archer from disengaging.</p>
+        <div class="ability-name"><strong>Hold Monster</strong><span>DC 17 WIS</span></div>
+        <p>The strongest lockdown on the sheet — Paralyzed targets can't act and give everyone Advantage.</p>
       </article>
 
       <article class="ability-item">
-        <div class="ability-name"><strong>Booming Blade</strong><span>Deterrent</span></div>
-        <p>Hits punish movement with +2d8 thunder — effective soft control against anything that needs to reposition to reach the backline.</p>
+        <div class="ability-name"><strong>Darkbolt</strong><span>Spell attacks + CON save</span></div>
+        <p>At 5th level, five rays of 1d10 cold; any target hit makes a CON save or loses its reactions until its next turn.</p>
+      </article>
+
+      <article class="ability-item">
+        <div class="ability-name"><strong>Weapon masteries</strong></div>
+        <p><strong>Whip — Slow:</strong> −10 ft. speed · <strong>Heavy Crossbow — Push:</strong> 10 ft. · <strong>Eldritch Smite:</strong> Prone · <strong>Booming Blade:</strong> punishes movement.</p>
       </article>
 
       <article class="ability-item compact">
-        <div class="ability-name"><strong>Vex mastery</strong></div>
-        <p>Guaranteed Advantage on your follow-up attack against the same target keeps Sneak Attack landing reliably even without a flanking ally.</p>
+        <div class="ability-name"><strong>Mudslick Tower</strong></div>
+        <p>Action: drop a tower — creatures in the area make a DC 15 DEX save, taking 10d10 bludgeoning (half on success).</p>
       </article>
     </section>
   </div>
 
   <section class="quick-reminders">
-    <div><strong>Sneak Attack fishing</strong><span>Hide with Cunning Action before your Action if no ally is adjacent to the target.</span></div>
-    <div><strong>Range vs. melee</strong><span>Eldritch Blast when you can't safely close, Gambler's Blade when you can.</span></div>
-    <div><strong>Nova turn</strong><span>Storm Stallion is a big spell slot — spend it on multiple grouped enemies, not a single target.</span></div>
+    <div><strong>Curse first</strong><span>Hexblade's Curse on turn one makes every hit +5 and crits on 19–20.</span></div>
+    <div><strong>Slot budget</strong><span>Three 5th-level slots per Short Rest — split them between Eldritch Smite, Shield, and Hold Monster. Magical Cunning regains up to two once per Long Rest.</span></div>
+    <div><strong>Sneak Attack fishing</strong><span>Vex, Shadow Step, or an adjacent ally all turn on Sneak Attack.</span></div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <p>The Storm's Debt · Jack's Level 13 quick reference · <a href="party.html">← Back to the Party</a></p>
+  <p>The Storm's Debt · Jack's Level 14 quick reference · <a href="party.html">← Back to the Party</a></p>
 </footer>
 
 </body>
