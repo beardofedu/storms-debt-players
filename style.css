@@ -725,7 +725,7 @@ blockquote {
 
 .level-up-callout ul {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   gap: .35rem 1.25rem;
   margin: .25rem 0 0;
   padding-left: 1.1rem;
@@ -951,6 +951,7 @@ blockquote {
   .level-up-callout .callout-title { color: #111; font-size: 7px; margin-bottom: .01in; }
   .level-up-callout ul { gap: .01in .08in; grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .level-up-callout li { color: #222; font-size: 5.8px; line-height: 1.18; }
+  .level-up-callout li strong { color: #111; }
   .turn-flow li { color: #222; font-size: 6.2px; line-height: 1.2; }
   .ability-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .045in; }
   .ability-panel { background: none; border-color: #777; padding: .045in; }
